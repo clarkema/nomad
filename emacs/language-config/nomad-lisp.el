@@ -1,14 +1,16 @@
-;(add-to-list 'load-path "~/.emacs.d/vendor/sly")
-;(require 'sly-autoloads)
-;(require 'slime)
-;(require 'slime-autoloads)
+;;; -*- lexical-binding: t -*-
 
-;(setq slime-contribs '(slime-fancy))
-;(load (expand-file-name "~/quicklisp/slime-helper.el"))
-;(add-hook 'sly-mode-hook 'sly-company-mode)
-;(eval-after-load 'company
-  ;'(add-to-list
-                                        ;'company-backends '(sly-company)))
+;;(add-to-list 'load-path "~/.emacs.d/vendor/sly")
+;;(require 'sly-autoloads)
+;;(require 'slime)
+;;(require 'slime-autoloads)
+;;
+;;(setq slime-contribs '(slime-fancy))
+;;(load (expand-file-name "~/quicklisp/slime-helper.el"))
+;;(add-hook 'sly-mode-hook 'sly-company-mode)
+;;(eval-after-load 'company
+;;'(add-to-list
+;;'company-backends '(sly-company)))
 
 (use-package sly
   :defer t
