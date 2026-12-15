@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t -*-
 ;;;
 ;;; org mode setup
 ;;; See https://blog.aaronbieber.com/2016/09/24/an-agenda-for-life-with-org-mode.html
