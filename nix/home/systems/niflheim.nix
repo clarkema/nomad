@@ -13,12 +13,9 @@ in
     ../features/emacs
   ];
 
-  programs.vscode = {
+  programs.vscodium = {
     enable = true;
-    package = pkgs.vscodium;
     profiles.default.extensions = with pkgs.vscode-extensions; [
-      github.copilot-chat
-      github.copilot
       asvetliakov.vscode-neovim
     ];
   };
