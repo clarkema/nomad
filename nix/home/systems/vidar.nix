@@ -79,6 +79,7 @@ in
     todoist-electron
     dnsutils # dig, etc.
     libreoffice-qt
+    get_iplayer
   ];
 
   # Add the home-manager bin directory to KDE's PATH so things like .desktop
